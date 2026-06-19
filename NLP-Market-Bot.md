@@ -1,18 +1,18 @@
-# Sentiment-AI Market Bot
+# NLP Customer Sentiment Model
 
 ## Overview
-An AI pipeline that leverages BERT and alternative data evaluation to extract deep customer sentiment and semantic embeddings from massive datasets of unstructured support interactions and feedback.
+An AI pipeline leveraging BERT to extract customer sentiment and semantic embeddings from unstructured support interactions and feedback.
 
-## Moroccan Market Context (HCP & Casablanca Stock Exchange)
-Tracking economic sentiment is a powerful tool used by institutions like the **High Commission for Planning (HCP)** to predict macroeconomic shifts, often moving in tandem with trends on the **Casablanca Stock Exchange**. This NLP Bot brings that high-level institutional capability to the corporate product level. By leveraging FinBERT and large language models to analyze real-time sentiment, it demonstrates the ability to translate unstructured alternative data into quantitative signals—a highly valued technique in competitive financial environments.
+## Moroccan Market Context (Enterprise Digitization)
+As Moroccan enterprises digitize their customer operations, understanding consumer sentiment in multi-lingual contexts (French, English, Arabic) is critical for strategic retention. This model applies advanced NLP techniques to analyze support tickets, aligning customer service performance with modern digital standards.
 
 ## Challenge
 Unstructured chat and ticketing data contained immense, untapped business value. The sheer volume made manual analysis impossible, causing missed opportunities in tracking leading indicators for customer satisfaction.
 
 ## Methodology
-- **News Ingestion**: Designed a real-time scraper for financial news using asynchronous Python requests.
-- **NLP Classification**: Fine-tuned a FinBERT model to accurately detect financial nuances and sentiment polarities.
-- **Signal Generation**: Calculated weighted moving averages of sentiment scores to provide actionable operational or trading signals.
+- **Data Ingestion**: Processed 50K+ multi-lingual customer support interactions.
+- **NLP Classification**: Fine-tuned a BERT-based model to categorize customer sentiment polarities and detect recurring pain points.
+- **Insight Extraction**: Developed a semantic embedding pipeline to group similar issues and surface leading customer satisfaction indicators.
 
 ## Impact & Results
 - Analyzed **50K+ Support Interactions**.
